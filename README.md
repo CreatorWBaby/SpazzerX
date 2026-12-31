@@ -4,7 +4,7 @@
 
 **World Edition, Early Access**
 
-SpazzerX ist ein Kart-Rennspiel für Windows mit Strecken in ganz Deutschland. Das Spiel wächst noch: Acht von 16 Cups sind fertig (Hamburg, Berlin, Bayern, Nordrhein-Westfalen, Baden-Württemberg, Hessen, Sachsen und Niedersachsen), die anderen Bundesländer kommen mit Updates.
+SpazzerX ist ein Kart-Rennspiel für Windows mit Strecken in ganz Deutschland. Das Spiel wächst noch: Acht von 16 Cups sind fertig (Hamburg, Berlin, Bayern, Nordrhein-Westfalen, Baden-Württemberg, Hessen, Sachsen und Niedersachsen), die anderen Bundesländer kommen mit Updates. Mit Freunden fährst du online über einen Raumcode aus vier Buchstaben, ohne Portfreigabe und ohne Epic-Konto.
 
 ## Download
 
